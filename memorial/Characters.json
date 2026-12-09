@@ -1,7 +1,6 @@
 {
     "characters": [
-        {"id": "CH0339_home", "name": "마나미", "new": true},
-        {"id": "CH0340_home", "name": "우라라", "new": true},
+        {"id": "CH0327_home", "name": "시미코(매지컬)", "new": true},
         {"id": "CH0222_home", "name": "나구사"},
         {"id": "CH0303_home", "name": "나구사(수영복)"},
         {"id": "Nagisa_home", "name": "나기사"},
@@ -34,6 +33,7 @@
         {"id": "CH0158_home", "name": "리오"},
         {"id": "CH0331_home", "name": "리오(무장)"},
         {"id": "CH0319_home", "name": "리츠"},
+        {"id": "CH0339_home", "name": "마나미"},
         {"id": "mari_home", "name": "마리"},
         {"id": "CH0186_home", "name": "마리(체육복)"},
         {"id": "CH0273_home", "name": "마리(아이돌)"},
@@ -161,6 +161,7 @@
         {"id": "Wakamo_home", "name": "와카모"},
         {"id": "Wakamo_Scene_0", "name": "와카모_장면"},
         {"id": "CH0175_home", "name": "와카모(수영복)"},
+        {"id": "CH0340_home", "name": "우라라"},
         {"id": "CH0110_home", "name": "우미카"},
         {"id": "CH0169_home", "name": "우이"},
         {"id": "CH0204_home", "name": "우이(수영복)"},
