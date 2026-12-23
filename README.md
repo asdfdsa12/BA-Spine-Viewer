@@ -22,4 +22,4 @@ demo: https://asdfdsa12.github.io/BA-Spine-Viewer
 - This is an unofficial fan project. It is not affiliated with or endorsed by NEXON.
 - It is for non-commercial use only, and all rights belong to the original copyright holders.
 - Animations are played with the [Spine Runtimes](https://esotericsoftware.com) by Esoteric Software, which are subject to their own license terms.
-- Assets: https://github.com/asdfdsa12/BA-Spine-Viewer-Assets
+- Assets: https://github.com/asdfdsa12/BA-Spine-Viewer-Asset
