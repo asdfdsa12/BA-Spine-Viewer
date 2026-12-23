@@ -1,6 +1,7 @@
 {
     "characters": [
-        {"id": "CH0327_home", "name": "시미코(매지컬)", "new": true},
+        {"id": "CH0359_home", "name": "마미", "new": true},
+        {"id": "CH0358_home", "name": "이쿠미", "new": true},
         {"id": "CH0222_home", "name": "나구사"},
         {"id": "CH0303_home", "name": "나구사(수영복)"},
         {"id": "Nagisa_home", "name": "나기사"},
@@ -115,6 +116,7 @@
         {"id": "CH0188_home", "name": "시로코(수영복)"},
         {"id": "CH0263_home", "name": "시로코*테러"},
         {"id": "Shimiko_home", "name": "시미코"},
+        {"id": "CH0327_home", "name": "시미코(매지컬)"},
         {"id": "Shizuko_home", "name": "시즈코"},
         {"id": "CH0180_home", "name": "시즈코(수영복)"},
         {"id": "Aru_home", "name": "아루"},
